@@ -236,7 +236,7 @@ setfenv(normal_f, env) -- defines an env for normal_f
 strictness.run_strict(normal_f, 3) --> produces an error
 ````
 
-And another example with `strictness.run_unstrict``:
+And another example with `strictness.run_unstrict`:
 
 ```lua
 local strictness = require 'strictness'
