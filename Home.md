@@ -250,13 +250,3 @@ setfenv(normal_f, env) -- defines an env for normal_f
 strictness.run_unstrict`(normal_f, 3) -- no error!
 print(env.some_var, some_var) --> 3, nil
 ````
-
-**[[⬆]](#TOC)**
-
-# <a name='license'>LICENSE</a>
-
-This work is under [MIT-LICENSE](http://www.opensource.org/licenses/mit-license.php)<br/>
-*Copyright (c) 2013-2014 Roland Yonaba*.<br/>
-See [LICENSE](http://github.com/Yonaba/strictness/blob/master/LICENSE).
-
-**[[⬆]](#TOC)**
